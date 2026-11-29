@@ -231,8 +231,8 @@
 
         <h4 class="group-title">The short version</h4>
         <ul class="group promises">
-          <li><strong>Works offline.</strong> The only thing MacMin ever downloads is one tiny file from this website, once a day, to see if there’s an update. You can turn that off in Settings.</li>
-          <li><strong>No tracking in the app.</strong> No analytics, ads or accounts. Window pictures stay in memory and vanish when the window comes back. Besides your settings, it keeps just a few small things on your Mac: a log for fixing bugs (no window titles, nothing you type), your Pro key if you have one, and when your free week started. None of it leaves your Mac. I just want your windows to look cool.</li>
+          <li><strong>Works offline.</strong> MacMin downloads one tiny file from this website once a day to see if there’s an update, and you can turn that off in Settings. With Pro, it also checks your key once a day, sending only the key and a scrambled code for your Mac (never its real ID), so your key stays on up to 5 Macs. No internet that day? Pro stays on.</li>
+          <li><strong>No tracking in the app.</strong> No analytics, ads or accounts. Window pictures stay in memory and vanish when the window comes back. Besides your settings, it keeps just a few small things on your Mac: a log for fixing bugs (no window titles, nothing you type), your Pro key if you have one, and when your free week started. Apart from that daily Pro check, none of it leaves your Mac. I just want your windows to look cool.</li>
           <li><strong>Checked by Apple.</strong> MacMin is signed with a Developer ID and notarized, so Apple’s automated malware check has looked at it before you ever see it.</li>
           <li><strong>Easy to remove.</strong> Quit it from the menu and drag it to the Trash. Its two permission switches can go too (<a href="#uninstall">how</a>).</li>
         </ul>
@@ -312,7 +312,7 @@
             <p class="price">$5 <span class="price-note">CAD, or USD in the US · once</span></p>
             <p class="plan-lede">Unlocks every other effect: fire, snow, smoke, black holes and the rest, plus any new ones I add later. Same app, nothing new to install.</p>
             <ul class="perks perks-inline" aria-label="What Pro gets you">
-              <li>Pay once, no subscription</li><li>Every Mac you own</li><li>Every future effect too</li>
+              <li>Pay once, no subscription</li><li>Up to 5 of your Macs</li><li>Every future effect too</li>
             </ul>
             <div class="buy-actions">
               <a class="btn btn-big btn-quiet" id="buy-link" href="https://buy.stripe.com/eVq4gAf70gnH8y5b6M2wU00">Get Pro · $5</a>
@@ -383,10 +383,10 @@
           <details><summary>What’s free?</summary><p>MacMin itself, Liquid Glass and Liquid Metal, and every setting they have. Forever. No ads, no “upgrade now” pop-ups every time you minimize.</p></details>
           <details><summary>Can I try Pro first?</summary><p>Yes. For seven days from the first time you open MacMin, every effect is unlocked. No sign-up, no card, nothing to cancel. When the week’s up, MacMin goes back to Liquid Glass and Liquid Metal, which stay free forever. Get Pro whenever you like to keep the rest.</p></details>
           <details><summary>What does Pro get me?</summary><p>Every effect that isn’t Liquid Glass or Liquid Metal, like Blobs, Shatter, Black Hole, Burn and Snow, plus any new ones I add later. $5, once.</p></details>
-          <details id="unlock"><summary>I bought Pro. How do I unlock it?</summary><p>Your Pro key is on the thank-you page right after you pay, and in an email from macmin@studiographic.ca called “Your MacMin Pro key”. Click the unlock link there, or copy the key (it starts with MACMIN-PRO), then open MacMin’s menu, click Settings, choose Enter Key and paste it in. Got another Mac? Paste the same key there too. Can’t find the email? Check your spam, or <a href="mailto:macmin@studiographic.ca">email me</a> and I’ll send it again.</p></details>
+          <details id="unlock"><summary>I bought Pro. How do I unlock it?</summary><p>Your Pro key is on the thank-you page right after you pay, and in an email from macmin@studiographic.ca called “Your MacMin Pro key”. Click the unlock link there, or copy the key (it starts with MACMIN-PRO), then open MacMin’s menu, click Settings, choose Enter Key and paste it in. Got another Mac? Paste the same key there too, on up to 5 Macs. Unlocking needs the internet, just that once. Can’t find the email? Check your spam, or <a href="mailto:macmin@studiographic.ca">email me</a> and I’ll send it again.</p></details>
           <details id="statement"><summary>Why does my card statement say Link?</summary><p>Checkout is run by Link, Stripe’s payment service, which also handles the sales tax and sends your receipt. So the charge shows up as LINK.COM* STUDIOGRAPHIC.CA, not MacMin. Questions about the payment go to Link’s support; anything about the app comes to me.</p></details>
           <details><summary>Is Pro a subscription?</summary><p>Nope, never. You pay $5 once and it’s yours, including every update that ever comes out. No renewals, no “your plan has expired.”</p></details>
-          <details><summary>Can I put it on my other Macs?</summary><p>Yes! The free version goes on as many Macs as you like, and one Pro purchase covers every Mac you own.</p></details>
+          <details id="macs"><summary>Can I put it on my other Macs?</summary><p>Yes! The free version goes on as many Macs as you like, and one Pro key unlocks up to 5 of yours. Just paste the same key on each.</p><p>Getting a new Mac? Open Settings on the old one and click Remove from This Mac first. Old Mac already gone? A Mac that hasn’t opened MacMin for 60 days frees its spot on its own. Or, if all 5 are taken, click Email Me a Reset Link in Settings to free them all at once. Your other Macs take their spots back by themselves.</p></details>
           <details><summary>Why isn’t it on the Mac App Store?</summary><p>App Store apps aren’t allowed to notice when you press minimize in other apps, which is kind of the whole point of MacMin. So it lives here instead, signed and notarized with Apple the same way.</p></details>
           <details id="update"><summary>How do I get updates?</summary><p>They’re free for everyone, forever. MacMin checks this website once a day and tells you in its menu when there’s a new version. To check right away, open Settings from the menu and click Check Now. You can turn automatic checks off there too.</p><p>To install one, download the newest version from <a href="#buy">this page</a>, quit MacMin, drag the new one into Applications and replace the old one. Pro stays unlocked.</p></details>
         </div>
@@ -412,7 +412,7 @@
   <section class="alert" aria-labelledby="t-close" id="closing">
     <img src="media/icon-128.png" alt="" width="64" height="64">
     <h2 id="t-close">Twenty-five years was long enough.</h2>
-    <p>Free to download, with every effect free for your first week. Keep them all for $5, once, on every Mac you own.</p>
+    <p>Free to download, with every effect free for your first week. Keep them all for $5, once, on up to 5 of your Macs.</p>
     <div class="alert-buttons">
       <button class="btn btn-quiet" type="button" id="keepGenie">Keep the Genie</button>
       <a class="btn" href="#buy">Download free</a>
