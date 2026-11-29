@@ -4,3 +4,8 @@
 media/src/
 media/*.gif
 .impeccable/
+
+# Internal notes: kept on this Mac, not served
+DESIGN.md
+PRODUCT.md
+README.md
