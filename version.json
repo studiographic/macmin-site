@@ -2,8 +2,8 @@
   "version": "1.0",
   "url": "https://macmin.studiographic.ca/#update",
   "notes": "The first release.",
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "minimumOS": "14.0",
   "file": "MacMin-1.0.dmg",
-  "sha256": "24149020011f32fcde0d8b8ab598f5030989a8d5c0e1f79c1ac5e8461c90df0a"
+  "sha256": "11ab22a287839ef57d4e190c60339e04db9fcc54071b4c4b14acd87b7febd0c6"
 }
